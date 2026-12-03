@@ -151,7 +151,7 @@ After a successful installation, the CLI must be configured with your <a target=
 
 You can do this by using the `configcat setup` command.
 
-<img src="assets/cli-setup2.gif" alt="ConfigCat CLI" />
+<img src="assets/cli-setup3.gif" alt="ConfigCat CLI" />
 
 #### Environment Variables
 Besides the configuration command above, the CLI can read your credentials from the following environment variables.
