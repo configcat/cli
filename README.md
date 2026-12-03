@@ -20,6 +20,7 @@ You can install the CLI on multiple operating systems using the following method
 Install the CLI with [Homebrew](https://brew.sh) from [ConfigCat's tap](https://github.com/configcat/homebrew-tap) by executing the following command:
 ```bash
 brew tap configcat/tap
+brew trust configcat/tap
 brew install configcat
 ```
 
@@ -31,6 +32,7 @@ brew install configcat
 Install the CLI with [Snapcraft](https://snapcraft.io/) by executing the following command:
 ```bash
 sudo snap install configcat
+sudo snap connect configcat:password-manager-service
 ```
 
 </details>
@@ -149,7 +151,7 @@ After a successful installation, the CLI must be configured with your <a target=
 
 You can do this by using the `configcat setup` command.
 
-<img src="assets/cli-setup2.gif" alt="ConfigCat CLI" />
+<img src="assets/cli-setup3.gif" alt="ConfigCat CLI" />
 
 #### Environment Variables
 Besides the configuration command above, the CLI can read your credentials from the following environment variables.
